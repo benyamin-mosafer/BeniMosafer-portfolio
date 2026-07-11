@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>بنیامین مسافر | Benyamin Mosafer — Frontend Developer & CEO of Tarkesh Shop</title>
+  <meta name="description" content="بنیامین مسافر — فرانت‌اند دولوپر و مدیرعامل ترکش‌شاپ (فروشگاه تخصصی War Thunder). ساخت رابط‌های جسور و تبدیل‌محور با HTML، CSS و JavaScript. | Benyamin Mosafer — Frontend Developer & CEO of Tarkesh Shop." />
+  <meta name="keywords" content="Benyamin Mosafer, بنیامین مسافر, Frontend Developer, فرانت اند, Tarkesh Shop, ترکش شاپ, War Thunder, HTML, CSS, JavaScript, UI/UX, Neo Brutalism, طراحی سایت" />
+  <meta name="author" content="Benyamin Mosafer" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#111111" />
+  <link rel="canonical" href="https://benimosafer.dev/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://benimosafer.dev/" />
+  <meta property="og:title" content="بنیامین مسافر | Benyamin Mosafer — Frontend Developer & CEO" />
+  <meta property="og:description" content="فرانت‌اند دولوپر و مدیرعامل ترکش‌شاپ. رابط‌های جسور، سریع و تبدیل‌محور — HTML / CSS / JS." />
+  <meta property="og:image" content="https://benimosafer.dev/assets/img/Logotarkeshshop.jpg" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:site_name" content="Benyamin Mosafer" />
+  <meta property="og:locale" content="fa_IR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="tr_TR" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Benyamin Mosafer — Frontend Developer & CEO of Tarkesh Shop" />
+  <meta name="twitter:description" content="Bold, fast, conversion-focused interfaces. HTML / CSS / JS — founder of tarkeshshop.com" />
+  <meta name="twitter:image" content="https://benimosafer.dev/assets/img/Logotarkeshshop.jpg" />
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23FFE566' stroke='%23111' stroke-width='6'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='monospace' font-size='22' font-weight='700' fill='%23111'%3EBM%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://benimosafer.dev/#person",
+        "name": "Benyamin Mosafer",
+        "alternateName": "بنیامین مسافر",
+        "url": "https://benimosafer.dev/",
+        "image": "https://benimosafer.dev/assets/img/Logotarkeshshop.jpg",
+        "jobTitle": "Frontend Developer",
+        "description": "Frontend developer and CEO of Tarkesh Shop, a War Thunder specialty store.",
+        "nationality": "Iran",
+        "knowsAbout": ["HTML", "CSS", "JavaScript", "UI/UX", "Responsive Design", "E-commerce"],
+        "sameAs": [
+          "https://tarkeshshop.com/",
+          "https://steamcommunity.com/id/Pezeshklander/",
+          "https://github.com/benyamin-mosafer",
+          "https://t.me/benimosafer"
+        ],
+        "worksFor": { "@id": "https://benimosafer.dev/#org" }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://benimosafer.dev/#org",
+        "name": "Tarkesh Shop",
+        "url": "https://tarkeshshop.com/",
+        "logo": "https://benimosafer.dev/assets/img/Logotarkeshshop.jpg",
+        "founder": { "@id": "https://benimosafer.dev/#person" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://benimosafer.dev/#website",
+        "url": "https://benimosafer.dev/",
+        "name": "Benyamin Mosafer — Portfolio",
+        "inLanguage": ["fa", "en", "tr"],
+        "publisher": { "@id": "https://benimosafer.dev/#person" }
+      }
+    ]
+  }
+  </script>
+
+  <script>
+    (function () {
+      try {
+        var lang = localStorage.getItem("bm-lang") || "fa";
+        if (lang !== "fa" && lang !== "en" && lang !== "tr") lang = "fa";
+        document.documentElement.lang = lang;
+        document.documentElement.dir = lang === "fa" ? "rtl" : "ltr";
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main" data-i18n="skip">پرش به محتوا</a>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" aria-label="Main">
+      <a class="logo" href="#hero" aria-label="Benyamin Mosafer">
+        <span class="logo-mark">BM</span>
+        <span class="logo-text" data-i18n="brandShort">بنیامین</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-i18n="nav.about">معرفی</a></li>
+        <li><a href="#skills" data-i18n="nav.skills">مهارت‌ها</a></li>
+        <li><a href="#lab" data-i18n="nav.lab">آزمایشگاه</a></li>
+        <li><a href="#projects" data-i18n="nav.projects">پروژه‌ها</a></li>
+        <li><a href="#journey" data-i18n="nav.journey">مسیر من</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">تماس</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language" data-i18n-aria="langGroup">
+          <button type="button" class="lang-btn is-active" data-lang="fa" aria-pressed="true">FA</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="tr" aria-pressed="false">TR</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile tab bar -->
+  <nav class="tab-bar" id="tabBar" aria-label="Sections">
+    <a href="#hero" class="tab-item is-active" data-section="hero">
+      <span class="tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M4 11L12 4l8 7"/><path d="M6 10v10h12V10"/></svg>
+      </span>
+      <span class="tab-label" data-i18n="tab.home">خانه</span>
+    </a>
+    <a href="#about" class="tab-item" data-section="about">
+      <span class="tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg>
+      </span>
+      <span class="tab-label" data-i18n="tab.about">معرفی</span>
+    </a>
+    <a href="#lab" class="tab-item" data-section="lab">
+      <span class="tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M4 5h16v12H4z"/><path d="M8 9l3 2.5L8 14"/><path d="M13 14h4"/></svg>
+      </span>
+      <span class="tab-label" data-i18n="tab.lab">ترمینال</span>
+    </a>
+    <a href="#projects" class="tab-item" data-section="projects">
+      <span class="tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M3 7h7l2 3h9v10H3z"/><path d="M3 7V4h8"/></svg>
+      </span>
+      <span class="tab-label" data-i18n="tab.projects">پروژه‌ها</span>
+    </a>
+    <a href="#contact" class="tab-item" data-section="contact">
+      <span class="tab-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>
+      </span>
+      <span class="tab-label" data-i18n="tab.contact">تماس</span>
+    </a>
+  </nav>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-labelledby="heroBrand">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-block hero-block--yellow"></div>
+        <div class="hero-block hero-block--blue"></div>
+        <div class="hero-block hero-block--coral"></div>
+      </div>
+      <div class="container hero-inner">
+        <p class="hero-eyebrow reveal" data-i18n="hero.eyebrow">Frontend Developer · Founder · Iran</p>
+        <h1 class="hero-brand reveal" id="heroBrand" data-i18n="brand">بنیامین مسافر</h1>
+        <p class="hero-headline reveal" data-i18n="hero.headline">کد می‌زنم تا محصول واقعی بسازم — نه فقط دمو</p>
+        <p class="hero-sub reveal" data-i18n="hero.sub">فرانت‌اند دولوپر و بنیان‌گذار ترکش‌شاپ. رابط‌های جسور، سریع و تبدیل‌محور می‌سازم.</p>
+        <div class="hero-cta reveal">
+          <a class="btn btn-primary" href="#projects" data-i18n="hero.ctaProjects">پروژه‌ها را ببین</a>
+          <a class="btn btn-secondary" href="#contact" data-i18n="hero.ctaContact">ارتباط بگیر</a>
+        </div>
+      </div>
+      <div class="hero-scroll reveal" aria-hidden="true">
+        <span class="hero-scroll-box"></span>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML5</span><span>★</span><span>CSS3</span><span>★</span><span>JAVASCRIPT</span><span>★</span><span>UI / UX</span><span>★</span><span>NEO BRUTALISM</span><span>★</span><span>TARKESH SHOP</span><span>★</span><span>WAR THUNDER</span><span>★</span><span>FRONTEND</span><span>★</span>
+        <span>HTML5</span><span>★</span><span>CSS3</span><span>★</span><span>JAVASCRIPT</span><span>★</span><span>UI / UX</span><span>★</span><span>NEO BRUTALISM</span><span>★</span><span>TARKESH SHOP</span><span>★</span><span>WAR THUNDER</span><span>★</span><span>FRONTEND</span><span>★</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="about.tag">۰۱ — معرفی</span>
+          <h2 class="section-title" data-i18n="about.title">من کی‌ام؟</h2>
+          <p class="section-lead" data-i18n="about.lead">فرانت‌اندکار و مدیرعامل فروشگاهی که هر روز با کاربر واقعی سروکار دارد.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p data-i18n="about.p1">من بنیامین مسافر هستم؛ اهل ایران، دانشجو و فرانت‌اند دولوپر. مدیر و مدیرعامل ترکش‌شاپ هم هستم — فروشگاه آنلاین تخصصی War Thunder.</p>
+            <p data-i18n="about.p2">روی HTML، CSS و JavaScript تمرکز دارم. UI جسور، تایپوگرافی قوی و انیمیشنی می‌سازم که حس قدرت بدهد، نه شلوغی.</p>
+            <p data-i18n="about.p3">از لندینگ شخصی تا فروشگاه کامل، هدفم یکی‌ست: تجربه‌ای که کاربر یادش بماند و اقدام کند.</p>
+            <aside class="about-facts" aria-label="Quick facts">
+              <div class="fact-block">
+                <span class="fact-label" data-i18n="about.factRole">نقش</span>
+                <span class="fact-value" data-i18n="about.factRoleVal">CEO</span>
+              </div>
+              <div class="fact-block fact-block--alt">
+                <span class="fact-label" data-i18n="about.factLoc">محل</span>
+                <span class="fact-value" data-i18n="about.factLocVal">ایران</span>
+              </div>
+              <div class="fact-block">
+                <span class="fact-label" data-i18n="about.factFocus">تمرکز</span>
+                <span class="fact-value" data-i18n="about.factFocusVal">Frontend</span>
+              </div>
+              <div class="fact-block fact-block--alt">
+                <span class="fact-label" data-i18n="about.factStatus">وضعیت</span>
+                <span class="fact-value" data-i18n="about.factStatusVal">دانشجو</span>
+              </div>
+            </aside>
+          </div>
+          <figure class="about-visual reveal">
+            <div class="about-visual-stack">
+              <div class="about-visual-frame">
+                <img
+                  src="assets/img/su30.png"
+                  alt="Sukhoi Su-30 — War Thunder"
+                  width="1920"
+                  height="1080"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <span class="about-visual-badge" data-i18n="about.visualBadge">War Thunder</span>
+            </div>
+            <figcaption data-i18n="about.visualCap">علاقه به نبرد هوایی — الهام اصلی ترکش‌شاپ</figcaption>
+          </figure>
+        </div>
+
+        <div class="interests reveal">
+          <h3 class="interests-title" data-i18n="interests.title">علاقه‌ها</h3>
+          <ul class="interests-grid">
+            <li class="interest-card">
+              <span class="interest-icon" aria-hidden="true">⚔</span>
+              <strong data-i18n="interests.history">تاریخ</strong>
+              <p data-i18n="interests.historyDesc">داستان تمدن‌ها، جنگ‌ها و آدم‌هایی که مسیر دنیا را عوض کردند.</p>
+            </li>
+            <li class="interest-card interest-card--alt">
+              <span class="interest-icon" aria-hidden="true">✈</span>
+              <strong data-i18n="interests.wt">War Thunder</strong>
+              <p data-i18n="interests.wtDesc">عاشق نبرد هوایی و زرهی‌ام — و همین علاقه، ترکش‌شاپ را ساخت.</p>
+            </li>
+            <li class="interest-card">
+              <span class="interest-icon" aria-hidden="true">◈</span>
+              <strong data-i18n="interests.ui">UI جسور</strong>
+              <p data-i18n="interests.uiDesc">طراحی‌هایی که مثل بیلبورد دیده می‌شوند و مثل محصول کار می‌کنند.</p>
+            </li>
+            <li class="interest-card interest-card--alt">
+              <span class="interest-icon" aria-hidden="true">⌘</span>
+              <strong data-i18n="interests.code">کدنویسی</strong>
+              <p data-i18n="interests.codeDesc">ساخت تجربه تعاملی با HTML، CSS و JavaScript خالص.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="skills.tag">۰۲ — مهارت‌ها</span>
+          <h2 class="section-title" data-i18n="skills.title">با چی می‌سازم؟</h2>
+          <p class="section-lead" data-i18n="skills.lead">ابزارهایی که هر روز محصول واقعی با آن‌ها بیرون می‌آید.</p>
+        </div>
+        <ul class="skills-grid">
+          <li class="skill-card reveal" data-level="95">
+            <span class="skill-name">HTML5</span>
+            <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"><span style="--level:95%"></span></div>
+          </li>
+          <li class="skill-card reveal" data-level="92">
+            <span class="skill-name">CSS3</span>
+            <div class="skill-bar" role="progressbar" aria-valuenow="92" aria-valuemin="0" aria-valuemax="100"><span style="--level:92%"></span></div>
+          </li>
+          <li class="skill-card reveal" data-level="88">
+            <span class="skill-name">JavaScript</span>
+            <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"><span style="--level:88%"></span></div>
+          </li>
+          <li class="skill-card reveal" data-level="90">
+            <span class="skill-name" data-i18n="skills.responsive">Responsive Design</span>
+            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><span style="--level:90%"></span></div>
+          </li>
+          <li class="skill-card reveal" data-level="88">
+            <span class="skill-name" data-i18n="skills.ui">UI / UX</span>
+            <div class="skill-bar" role="progressbar" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"><span style="--level:88%"></span></div>
+          </li>
+          <li class="skill-card reveal" data-level="82">
+            <span class="skill-name">Git</span>
+            <div class="skill-bar" role="progressbar" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100"><span style="--level:82%"></span></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- LAB / TERMINAL — wow feature -->
+    <section class="section lab" id="lab">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="lab.tag">۰۳ — آزمایشگاه</span>
+          <h2 class="section-title" data-i18n="lab.title">BM Terminal</h2>
+          <p class="section-lead" data-i18n="lab.lead">ترمینال زنده بنویس. دستور بزن و ببین کد چطور جواب می‌دهد.</p>
+        </div>
+        <div class="terminal reveal" id="terminal">
+          <div class="terminal-bar">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-title">bm@mosafer:~</span>
+          </div>
+          <div class="terminal-body" id="terminalBody" aria-live="polite"></div>
+          <form class="terminal-input-row" id="terminalForm" autocomplete="off">
+            <label class="visually-hidden" for="terminalInput" data-i18n="lab.inputLabel">دستور</label>
+            <span class="terminal-prompt" aria-hidden="true">❯</span>
+            <input type="text" id="terminalInput" spellcheck="false" data-i18n-placeholder="lab.placeholder" placeholder="help را تایپ کن…" />
+          </form>
+          <div class="terminal-hints">
+            <button type="button" class="hint-chip" data-cmd="help">help</button>
+            <button type="button" class="hint-chip" data-cmd="whoami">whoami</button>
+            <button type="button" class="hint-chip" data-cmd="shop">shop</button>
+            <button type="button" class="hint-chip" data-cmd="skills">skills</button>
+            <button type="button" class="hint-chip" data-cmd="projects">projects</button>
+            <button type="button" class="hint-chip" data-cmd="history">history</button>
+            <button type="button" class="hint-chip" data-cmd="steam">steam</button>
+            <button type="button" class="hint-chip" data-cmd="joke">joke</button>
+            <button type="button" class="hint-chip" data-cmd="hack">hack</button>
+            <button type="button" class="hint-chip" data-cmd="matrix">matrix</button>
+            <button type="button" class="hint-chip" data-cmd="theme">theme</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="projects.tag">۰۴ — پروژه‌ها</span>
+          <h2 class="section-title" data-i18n="projects.title">محصولاتی که ساختم</h2>
+          <p class="section-lead" data-i18n="projects.lead">از فروشگاه واقعی تا برند شخصی — کارهایی که آنلاین‌اند.</p>
+        </div>
+
+        <article class="project-featured reveal">
+          <div class="project-featured-layout">
+            <figure class="project-cover">
+              <div class="project-cover-stack">
+                <div class="project-cover-frame">
+                  <img
+                    src="assets/img/Logotarkeshshop.jpg"
+                    alt="Tarkesh Shop — War Thunder Store"
+                    width="512"
+                    height="512"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <span class="project-live" data-i18n="projects.live">آنلاین</span>
+              </div>
+              <figcaption data-i18n="projects.p1.kicker">فروشگاه تخصصی War Thunder</figcaption>
+            </figure>
+            <div class="project-featured-body">
+              <div class="project-featured-badge" data-i18n="projects.featured">پروژه اصلی · مدیرعامل</div>
+              <div class="project-meta">
+                <span class="project-num">01</span>
+                <span class="project-tags">E-commerce · War Thunder · Live</span>
+              </div>
+              <h3 class="project-title" data-i18n="projects.p1.title">ترکش‌شاپ — Tarkesh Shop</h3>
+              <p class="project-role" data-i18n="projects.p1.role">مدیر و مدیرعامل فروشگاه</p>
+              <p class="project-desc" data-i18n="projects.p1.desc">فروشگاه آنلاین تخصصی War Thunder برای خرید گلدن ایگل، پک‌های پریمیوم، باندل و خدمات بوستینگ — با تحویل سریع، پشتیبانی ۲۴/۷ و ضمانت بازگشت وجه.</p>
+              <ul class="project-points">
+                <li data-i18n="projects.p1.point1">محصولات: Golden Eagles، پک پریمیوم، اکانت پریمیوم، بوستینگ</li>
+                <li data-i18n="projects.p1.point2">تحویل ۲۰ دقیقه تا ۱ ساعت · پشتیبانی فارسی ۲۴ ساعته</li>
+                <li data-i18n="projects.p1.point3">تجربه خرید کامل: لیست قیمت، نظرات مشتریان، ارتباط تلگرام و دیسکورد</li>
+              </ul>
+              <div class="project-featured-stats">
+                <div class="shop-stat"><span>GE</span><strong data-i18n="projects.p1.stat1">گلدن ایگل</strong></div>
+                <div class="shop-stat"><span>24/7</span><strong data-i18n="projects.p1.stat2">پشتیبانی</strong></div>
+                <div class="shop-stat"><span>~1h</span><strong data-i18n="projects.p1.stat3">تحویل</strong></div>
+              </div>
+              <div class="project-links">
+                <a href="https://tarkeshshop.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="projects.visit">مشاهده سایت</a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="projects-grid">
+          <article class="project-card project-card--alt reveal">
+            <div class="project-meta">
+              <span class="project-num">02</span>
+              <span class="project-tags">Neo Brutalism · i18n</span>
+            </div>
+            <h3 class="project-title" data-i18n="projects.p2.title">سایت شخصی برند</h3>
+            <p class="project-desc" data-i18n="projects.p2.desc">همین سایت — هویت Neo Brutalism، سه‌زبانه، ترمینال تعاملی و تمرکز روی تبدیل بازدیدکننده به پیام.</p>
+            <div class="project-links">
+              <a href="#hero" class="btn btn-sm" data-i18n="projects.demo">دمو</a>
+            </div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-meta">
+              <span class="project-num">03</span>
+              <span class="project-tags">UI · Conversion</span>
+            </div>
+            <h3 class="project-title" data-i18n="projects.p3.title">لندینگ‌های تبدیل‌محور</h3>
+            <p class="project-desc" data-i18n="projects.p3.desc">صفحات فرود با هیرو قوی، CTA واضح و انیمیشن کنترل‌شده برای برندها و محصولات دیجیتال.</p>
+            <div class="project-links">
+              <a href="#contact" class="btn btn-sm" data-i18n="projects.cta">سفارش مشابه</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey" id="journey">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="journey.tag">۰۵ — مسیر من</span>
+          <h2 class="section-title" data-i18n="journey.title">مسیر تا اینجا</h2>
+          <p class="section-lead" data-i18n="journey.lead">از اولین خط کد تا فروشگاه آنلاین واقعی.</p>
+        </div>
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year" data-i18n="journey.j1.year">شروع</span>
+              <h3 data-i18n="journey.j1.title">ورود به وب</h3>
+              <p data-i18n="journey.j1.desc">اولین خطوط HTML و CSS — فهمیدم طراحی و کد می‌توانند یک تجربه واحد بسازند.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year" data-i18n="journey.j2.year">تمرین</span>
+              <h3 data-i18n="journey.j2.title">ساخت و آزمون</h3>
+              <p data-i18n="journey.j2.desc">لندینگ‌ها، کامپوننت‌ها و انیمیشن‌ها. هر پروژه یک درس تازه بود.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year" data-i18n="journey.j3.year">الان</span>
+              <h3 data-i18n="journey.j3.title">بنیان‌گذار ترکش‌شاپ</h3>
+              <p data-i18n="journey.j3.desc">مدیر و مدیرعامل ترکش‌شاپ؛ همزمان دانشجو و فرانت‌اندکار با تمرکز روی محصول واقعی.</p>
+            </div>
+          </li>
+          <li class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <span class="timeline-year" data-i18n="journey.j4.year">بعدی</span>
+              <h3 data-i18n="journey.j4.title">محصولات بزرگ‌تر</h3>
+              <p data-i18n="journey.j4.desc">گسترش ترکش‌شاپ، عمیق‌تر شدن در JavaScript و ساخت تجربه‌های وب قوی‌تر.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag" data-i18n="contact.tag">۰۶ — تماس</span>
+          <h2 class="section-title" data-i18n="contact.title">با من در ارتباط باشید</h2>
+          <p class="section-lead" data-i18n="contact.lead">پروژه، همکاری یا فقط یک سلام — پیام بفرست.</p>
+        </div>
+        <div class="contact-grid">
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="field">
+              <label for="name" data-i18n="contact.name">نام</label>
+              <input type="text" id="name" name="name" autocomplete="name" required />
+              <span class="field-error" id="nameError" hidden data-i18n="contact.errName">نام را وارد کنید</span>
+            </div>
+            <div class="field">
+              <label for="email" data-i18n="contact.email">ایمیل</label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+              <span class="field-error" id="emailError" hidden data-i18n="contact.errEmail">ایمیل معتبر وارد کنید</span>
+            </div>
+            <div class="field">
+              <label for="message" data-i18n="contact.message">پیام</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+              <span class="field-error" id="messageError" hidden data-i18n="contact.errMessage">پیام را بنویسید</span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block" data-i18n="contact.submit">ارسال پیام</button>
+            <p class="form-success" id="formSuccess" hidden data-i18n="contact.success">مرسی! پیامت ثبت شد — به‌زودی جواب می‌دهم.</p>
+          </form>
+          <aside class="contact-aside reveal">
+            <p class="contact-note" data-i18n="contact.note">برای همکاری، فریلنس، ترکش‌شاپ یا سوال فنی خوشحال می‌شوم حرف بزنیم.</p>
+            <ul class="social-list">
+              <li>
+                <a href="https://steamcommunity.com/id/Pezeshklander/" target="_blank" rel="noopener noreferrer" class="social-link social-link--steam">
+                  <span class="social-label">Steam</span>
+                  <span>Pezeshklander</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://tarkeshshop.com/" target="_blank" rel="noopener noreferrer" class="social-link">
+                  <span class="social-label">Shop</span>
+                  <span>tarkeshshop.com</span>
+                </a>
+              </li>
+              <li>
+                <a href="mailto:hello@benimosafer.dev" class="social-link">
+                  <span class="social-label">Email</span>
+                  <span>hello@benimosafer.dev</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://t.me/benimosafer" target="_blank" rel="noopener noreferrer" class="social-link">
+                  <span class="social-label">Telegram</span>
+                  <span>@benimosafer</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/benyamin-mosafer" target="_blank" rel="noopener noreferrer" class="social-link">
+                  <span class="social-label">GitHub</span>
+                  <span>@benyamin-mosafer</span>
+                </a>
+              </li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark">BM</span>
+        <span data-i18n="brand">بنیامین مسافر</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#about" data-i18n="nav.about">معرفی</a>
+        <a href="#lab" data-i18n="nav.lab">آزمایشگاه</a>
+        <a href="#projects" data-i18n="nav.projects">پروژه‌ها</a>
+        <a href="#contact" data-i18n="nav.contact">تماس</a>
+      </nav>
+      <p class="footer-copy">
+        <span data-i18n="footer.copy">© ۲۰۲۶ بنیامین مسافر. همه حقوق محفوظ است.</span>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
